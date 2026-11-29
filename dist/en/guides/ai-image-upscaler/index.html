@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free AI Image Upscaler, 2× in Your Browser | iPunk AI Radar</title>
+<meta name="description" content="Upscale a PNG, JPEG, or WebP to twice its width and height without uploading it. Compare AI and regular resize at the same size, then save either PNG.">
+<link rel="canonical" href="https://ai.ipunk.cn/en/guides/ai-image-upscaler/">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/guides.css"><link rel="stylesheet" href="/ai-image-upscaler.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Free AI Image Upscaler","url":"https://ai.ipunk.cn/en/guides/ai-image-upscaler/","applicationCategory":"MultimediaApplication","operatingSystem":"Web","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
+<script type="module" src="/analytics.mjs"></script>
+<script type="module" src="/ai-image-upscaler.mjs"></script>
+</head><body class="guide-page">
+<header class="topbar"><div class="wrap nav"><a class="brand" href="/en/"><span>iP</span>AI Radar</a><nav class="navlinks" aria-label="Main navigation"><a href="/en/guides/best-ai-image-generator/">Image generator guide</a></nav></div></header>
+<main class="wrap guide-main">
+<header class="guide-header"><h1>Free AI Image Upscaler</h1>
+<p class="guide-answer">Double the width and height of a PNG, JPEG, or WebP without uploading it. Compare the AI result with a regular resize at the same size, then download the PNG you prefer.</p></header>
+<article class="article guide-article">
+<section id="upscale"><h2>Upscale an image by 2×</h2>
+<form id="upscale-form" class="upscale-form" hidden>
+<label>Image file<input type="file" accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp" aria-describedby="image-limits"></label>
+<p id="image-limits">Up to 1024 pixels on each side and 8 MiB. Transparency is filled with white.</p>
+<div class="upscale-controls"><button type="submit">Upscale</button><button type="button" data-sample>Try sample</button><button type="button" data-stop disabled>Stop</button></div>
+<progress max="1" value="0" aria-label="Upscale progress"></progress>
+<p role="status" aria-live="polite">Choose an image or try the sample.</p>
+</form>
+<p id="upscale-start-note">This tool needs JavaScript. You can still <a href="#example">view the worked example</a>.</p>
+<div id="upscale-results" class="upscale-results" hidden>
+<figure><canvas data-normal aria-label="Regular resize preview"></canvas><figcaption><strong>Regular resize</strong><a data-save-normal download="regular-2x.png">Download PNG</a></figcaption></figure>
+<figure><canvas data-ai aria-label="AI upscale preview"></canvas><figcaption><strong>AI upscale</strong><a data-save-ai download="ai-2x.png">Download PNG</a></figcaption></figure>
+</div>
+</section>
+<section id="example"><h2>Try the same edges, lines and lettering</h2>
+<p>The <a href="/evidence/ai-image-upscaler/sample.png" download>192 × 128 test image</a> includes thin lines, curved edges and small letters. Both methods output 384 × 256 pixels. Look for ringing around the lines, a change in letter shapes or extra blur. Inspect your own output at its intended size before using it.</p>
+<div class="upscale-results">
+<figure><img src="/evidence/ai-image-upscaler/regular-2x.png" width="384" height="256" loading="lazy" alt="Regular resize of the green ring, diagonal lines and labels"><figcaption><strong>Regular resize</strong><a href="/evidence/ai-image-upscaler/regular-2x.png" download>Download example</a></figcaption></figure>
+<figure><img src="/evidence/ai-image-upscaler/ai-2x.png" width="384" height="256" loading="lazy" alt="AI enlargement of the same ring, lines and labels"><figcaption><strong>AI upscale</strong><a href="/evidence/ai-image-upscaler/ai-2x.png" download>Download example</a></figcaption></figure>
+</div>
+</section>
+<section id="details"><h2>When to keep the regular resize</h2>
+<p>For illustrations and photos, you may prefer the reconstructed edges from the AI model. For lettering, logos and diagrams, compare against the original to make sure the shape is still correct. Enlarging a faint number or face cannot confirm what was originally there.</p>
+<p>The tool exports a still PNG, fills transparent areas with white and does not carry over original file metadata. If an animated input can be opened, only its first frame is used.</p>
+</section>
+<section id="offline"><h2>What stays in your browser</h2>
+<p>The first run loads the TensorFlow.js engine and the trained 2× model from this site. Your selected image is decoded and processed in this tab. No account or inference API is used. A slow device may take longer, especially on images close to the size limit.</p>
+<p><a href="https://upscalerjs.com/models/">UpscalerJS model documentation</a> · <a href="/vendor/ai-image-upscaler/ESRGAN-LICENSE.txt">Model license</a> · <a href="/vendor/ai-image-upscaler/TENSORFLOW-LICENSE.txt">TensorFlow.js license</a></p>
+</section>
+</article></main>
+<footer class="footer"><div class="wrap footer-inner"><a href="/en/">iPunk AI Radar</a></div><p class="wrap" data-analytics-privacy><a href="/en/privacy/">Privacy and analytics</a></p></footer>
+</body></html>
