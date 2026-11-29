@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free AI Background Remover: Transparent PNG, No Upload | iPunk AI Radar</title>
+<meta name="description" content="Remove the background from a photo in your browser. Inspect the cutout on light and dark backgrounds, then download a transparent PNG at the original size.">
+<link rel="canonical" href="https://ai.ipunk.cn/en/guides/ai-background-remover/">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/guides.css"><link rel="stylesheet" href="/local-image-tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Free AI Background Remover","url":"https://ai.ipunk.cn/en/guides/ai-background-remover/","applicationCategory":"MultimediaApplication","operatingSystem":"Web","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
+<script type="module" src="/analytics.mjs"></script><script type="module" src="/background-remover.mjs"></script></head>
+<body class="guide-page">
+<header class="topbar"><div class="wrap nav"><a class="brand" href="/en/"><span>iP</span>AI Radar</a><nav class="navlinks" aria-label="Main navigation"><a href="/en/guides/ai-image-upscaler/">AI image upscaler</a></nav></div></header>
+<main class="wrap guide-main">
+<header class="guide-header"><h1>Free AI Background Remover</h1>
+<p class="guide-answer">Remove a photo background in your browser and save a transparent PNG at the original size. Choose an image with one clear subject. Check the cutout on a light or dark preview before downloading.</p></header>
+<article class="article guide-article">
+<section id="remove-background"><h2>Remove a photo background</h2>
+<form id="remove-background-form" class="local-image-form" hidden>
+<label>Image file<input type="file" accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp" aria-describedby="cutout-limits"></label>
+<p id="cutout-limits">PNG, JPEG or WebP, up to 2048 pixels per side and 12 MiB. The first run downloads about 15 MiB of model and engine files.</p>
+<div class="local-image-controls"><button type="submit">Remove background</button><button type="button" data-sample>Try sample</button></div>
+<p role="status" aria-live="polite">Choose an image or try the sample.</p>
+</form>
+<p id="background-start-note">This tool needs JavaScript. You can still <a href="#example">view the sample</a>.</p>
+<div id="cutout-results" hidden>
+<label class="cutout-backdrop">Preview background <select data-backdrop><option value="checkerboard">Checkerboard</option><option value="light">White</option><option value="dark">Dark</option></select></label>
+<div class="local-image-results">
+<figure><canvas data-original aria-label="Original image"></canvas><figcaption><strong>Original</strong></figcaption></figure>
+<figure><canvas data-cutout class="cutout-preview" aria-label="Transparent cutout preview"></canvas><figcaption><strong>Cutout</strong><a data-save download="transparent-background.png">Download transparent PNG</a></figcaption></figure>
+</div></div>
+</section>
+<section id="example"><h2>Check a cutout before using it</h2>
+<p>Try the red apple on a red surface. Check the stem and the lower edge where the fruit meets its shadow. Switch between white and dark to spot a fringe that may be harder to see on checkerboard.</p>
+<p><a href="/evidence/background-remover/apple-sample.jpg" download>Download the test photo</a>. The sample is a resized copy of <a href="https://commons.wikimedia.org/wiki/File:Apple_on_red_background.jpg">FTKelle’s Apple on red background</a>, published under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</p>
+<div class="local-image-results">
+<figure><img src="/evidence/background-remover/apple-sample.jpg" width="540" height="720" loading="lazy" alt="A red and yellow apple photographed against a red surface"><figcaption><strong>Original photo</strong></figcaption></figure>
+<figure><img class="cutout-preview" src="/evidence/background-remover/apple-cutout.png" width="540" height="720" loading="lazy" alt="The same apple with the background replaced by transparency"><figcaption><strong>Browser output</strong><a href="/evidence/background-remover/apple-cutout.png" download>Download example</a></figcaption></figure>
+</div>
+</section>
+<section id="limits"><h2>Which photos work best?</h2>
+<p>Choose a clearly separated foreground subject. Hair, transparent objects, several overlapping subjects and busy backgrounds can leave holes or colored fringes. Try a tighter crop if the tool keeps the wrong object. Compare with the original photo to see which details were lost.</p>
+<p>The background picker changes the preview. The downloaded PNG keeps the transparent regions. The output does not carry over original file metadata. The tool uses the first frame of a supported animated image.</p>
+</section>
+<section id="privacy"><h2>Where the processing happens</h2>
+<p>The U²-Net model and ONNX Runtime load from this site and run in your tab. Your photo stays on your device. After the model loads, processing another local file in the same tab does not require a new download.</p>
+<p><a href="https://github.com/xuebinqin/U-2-Net">U²-Net model project</a> · <a href="/vendor/background-remover/U2NET-LICENSE.txt">Model license</a> · <a href="/vendor/background-remover/ONNXRUNTIME-LICENSE.txt">Runtime license</a> · <a href="/vendor/background-remover/ONNXRUNTIME-NOTICES.txt">Third-party notices</a></p>
+</section>
+</article></main>
+<footer class="footer"><div class="wrap footer-inner"><a href="/en/">iPunk AI Radar</a></div><p class="wrap" data-analytics-privacy><a href="/en/privacy/">Privacy and analytics</a></p></footer>
+</body></html>
