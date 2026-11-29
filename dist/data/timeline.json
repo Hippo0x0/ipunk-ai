@@ -1,73 +1,7 @@
 {
-  "generated_at": "2026-11-28T02:01:22.762Z",
+  "generated_at": "2026-11-29T02:02:32.998Z",
   "source": "Daily GitHub REST API snapshots",
   "snapshots": [
-    {
-      "date": "2026-10-30",
-      "captured_at": "2026-10-30T07:20:46.536Z",
-      "projects": [
-        {
-          "slug": "rea",
-          "stars": 409201,
-          "forks": 102485
-        },
-        {
-          "slug": "openclaw",
-          "stars": 393405,
-          "forks": 82695
-        },
-        {
-          "slug": "jev",
-          "stars": 0,
-          "forks": 0
-        },
-        {
-          "slug": "gemini-cli",
-          "stars": 108624,
-          "forks": 14878
-        },
-        {
-          "slug": "browser-use",
-          "stars": 119525,
-          "forks": 13305
-        },
-        {
-          "slug": "markitdown",
-          "stars": 192949,
-          "forks": 14440
-        },
-        {
-          "slug": "claude-code",
-          "stars": 153897,
-          "forks": 26084
-        },
-        {
-          "slug": "codex-cli",
-          "stars": 131629,
-          "forks": 20798
-        },
-        {
-          "slug": "qwen-code",
-          "stars": 28823,
-          "forks": 3286
-        },
-        {
-          "slug": "opencode",
-          "stars": 223141,
-          "forks": 29930
-        },
-        {
-          "slug": "cline",
-          "stars": 71052,
-          "forks": 7799
-        },
-        {
-          "slug": "deepseek-harness",
-          "stars": 266196,
-          "forks": 32275
-        }
-      ]
-    },
     {
       "date": "2026-10-31",
       "captured_at": "2026-10-31T07:08:48.620Z",
@@ -1979,6 +1913,72 @@
           "slug": "deepseek-harness",
           "stars": 288063,
           "forks": 35979
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "captured_at": "2026-11-29T02:02:32.998Z",
+      "projects": [
+        {
+          "slug": "rea",
+          "stars": 482298,
+          "forks": 117058
+        },
+        {
+          "slug": "openclaw",
+          "stars": 395411,
+          "forks": 83024
+        },
+        {
+          "slug": "jev",
+          "stars": 0,
+          "forks": 0
+        },
+        {
+          "slug": "gemini-cli",
+          "stars": 109322,
+          "forks": 15031
+        },
+        {
+          "slug": "browser-use",
+          "stars": 122295,
+          "forks": 13688
+        },
+        {
+          "slug": "markitdown",
+          "stars": 198879,
+          "forks": 15116
+        },
+        {
+          "slug": "claude-code",
+          "stars": 157425,
+          "forks": 25090
+        },
+        {
+          "slug": "codex-cli",
+          "stars": 136709,
+          "forks": 21665
+        },
+        {
+          "slug": "qwen-code",
+          "stars": 31020,
+          "forks": 3596
+        },
+        {
+          "slug": "opencode",
+          "stars": 229825,
+          "forks": 31312
+        },
+        {
+          "slug": "cline",
+          "stars": 71974,
+          "forks": 7980
+        },
+        {
+          "slug": "deepseek-harness",
+          "stars": 288453,
+          "forks": 36044
         }
       ]
     }
