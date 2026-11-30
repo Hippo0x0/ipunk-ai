@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-11-30T02:00:30.607182+00:00",
+  "source_ai_head": "7fb122bfd8abd32e4e27cb4f8955d0c1a8922ffa",
+  "method": "Read-only HTTP without browser/analytics execution; one request per target, failures unknown. AI compared before daily metric render.",
+  "paths": [
+    {
+      "url": "https://ai.ipunk.cn/en/guides/ollama-vs-lm-studio/",
+      "http_status": 200,
+      "transport_ok": true,
+      "sha256": "9bd8232a1b6baa04de1a5ecf8f2a85d87a7c65b01185f7281b3e6e4d0e1bd027",
+      "self_canonical": true,
+      "noindex": false,
+      "title": "Ollama vs LM Studio: Same GGUF and Local API Checks | iPunk AI Radar",
+      "matches_pre_update_source": true
+    },
+    {
+      "url": "https://ai.ipunk.cn/en/guides/ollama-context-length/",
+      "http_status": 200,
+      "transport_ok": true,
+      "sha256": "c2d293c6d879ae9a8e492c543e85a999c6ab06f490abd45f20ee2d8d026ede6f",
+      "self_canonical": true,
+      "noindex": false,
+      "title": "Ollama Context Length: Set It and Verify the Running Model | iPunk AI Radar",
+      "matches_pre_update_source": true
+    },
+    {
+      "url": "https://ai.ipunk.cn/en/guides/ai-image-upscaler/",
+      "http_status": 404,
+      "transport_ok": true,
+      "sha256": "0e4d84cf0e921d66d8ef3878b50820389e3476dbf2c0fddc36538712f303132b"
+    },
+    {
+      "url": "https://ai.ipunk.cn/en/guides/ai-background-remover/",
+      "http_status": 404,
+      "transport_ok": true,
+      "sha256": "0e4d84cf0e921d66d8ef3878b50820389e3476dbf2c0fddc36538712f303132b"
+    },
+    {
+      "url": "https://ai.ipunk.cn/data/projects.json",
+      "http_status": 200,
+      "transport_ok": true,
+      "sha256": "97e296985444bd8ce33657cbdf26637b276c545e6df85efcc92f33036bec364e",
+      "matches_pre_update_source": false,
+      "captured_at": "2026-11-28T02:01:22.762Z"
+    }
+  ],
+  "qualification": "Availability does not prove ordinary Google crawl, indexing, telemetry ingestion or search growth."
+}
