@@ -1,0 +1,29 @@
+{
+  "captured_at": "2026-12-06T02:04:21.829Z",
+  "search_type": "web",
+  "data_state": "final",
+  "timezone": "America/Los_Angeles",
+  "page_filter": "https://ai.ipunk.cn/projects/opencode/",
+  "response": {
+    "ok": true,
+    "siteUrl": "https://ai.ipunk.cn/",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "dimensions": [
+      "date"
+    ],
+    "rowCount": 1,
+    "rows": [
+      {
+        "keys": [
+          "2026-12-03"
+        ],
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 1,
+        "position": 4
+      }
+    ],
+    "hasMore": false
+  }
+}
