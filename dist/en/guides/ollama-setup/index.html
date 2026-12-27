@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ollama Setup Guide: Run Local Models and Check Your API | iPunk AI Radar</title>
-<meta name="description" content="Set up Ollama, run a first model, check native and OpenAI-compatible endpoints, and choose the right next step for GPU, OpenCode or document search.">
+<title>Ollama Setup: Install, Base URL, Port &amp; Local API Check | iPunk AI Radar</title>
+<meta name="description" content="Install Ollama, start the local server on port 11434, use http://127.0.0.1:11434/v1 as your OpenAI base URL (no API key needed), and remove models cleanly.">
 <link rel="canonical" href="https://ai.ipunk.cn/en/guides/ollama-setup/">
 <link rel="alternate" hreflang="zh-CN" href="https://ai.ipunk.cn/guides/ollama-setup/">
 <link rel="alternate" hreflang="en" href="https://ai.ipunk.cn/en/guides/ollama-setup/">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/guides.css">
-<meta property="og:title" content="Ollama Setup Guide: Run Local Models and Check Your API">
-<meta property="og:description" content="Set up Ollama, run a first model, check native and OpenAI-compatible endpoints, and choose the right next step for GPU, OpenCode or document search.">
+<meta property="og:title" content="Ollama Setup: Install, Base URL, Port &amp; Local API Check">
+<meta property="og:description" content="Install Ollama, start the local server on port 11434, use http://127.0.0.1:11434/v1 as your OpenAI base URL (no API key needed), and remove models cleanly.">
 <meta property="og:url" content="https://ai.ipunk.cn/en/guides/ollama-setup/">
 <meta property="og:type" content="article">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Ollama Setup Guide: Run Local Models and Check Your API","datePublished":"2026-11-28","dateModified":"2026-11-28","inLanguage":"en","mainEntityOfPage":"https://ai.ipunk.cn/en/guides/ollama-setup/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Ollama Setup: Install, Base URL, Port & Local API Check","datePublished":"2026-11-28","dateModified":"2026-12-28","inLanguage":"en","mainEntityOfPage":"https://ai.ipunk.cn/en/guides/ollama-setup/"}</script>
 <script type="module" src="/analytics.mjs"></script>
 </head>
 <body class="guide-page">
@@ -34,6 +34,16 @@ ollama ps</code></pre>
 <p>The example downloads a small model if it is missing. An assistant reply confirms a prompt completed. The exact tag in <code>ollama ps</code> confirms it is loaded on the server the CLI is using. Check promptly because the model can unload after a timeout. For a first run on Apple Silicon, follow the <a href="/en/guides/run-llm-locally/">full Mac setup and loopback test</a>.</p>
 </section>
 <section id="check"><h2>Check the server, model list and endpoints</h2>
+<table>
+<thead><tr><th>Common setting or command</th><th>Default value or action</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>Native API base URL</td><td><code>http://127.0.0.1:11434</code></td><td>Used by <code>/api/version</code>, <code>/api/tags</code>, and <code>/api/chat</code></td></tr>
+<tr><td>OpenAI-compatible base URL</td><td><code>http://127.0.0.1:11434/v1</code></td><td>Used by OpenAI SDKs and OpenCode (<code>/v1/models</code>, <code>/v1/chat/completions</code>)</td></tr>
+<tr><td>Local API key</td><td>Not enforced locally (use any placeholder like <code>ollama</code> if a client requires one)</td><td>Do not expose port 11434 directly to the public internet</td></tr>
+<tr><td>Change listening host or port</td><td>Set <code>OLLAMA_HOST=127.0.0.1:11435</code> before starting <code>ollama serve</code></td><td>Pass <code>--port</code> when running <code>check-ollama.py</code></td></tr>
+<tr><td>Delete a downloaded model</td><td><code>ollama rm &lt;model-tag&gt;</code>, then confirm with <code>ollama list</code></td><td>Frees disk space; see the <a href="/en/guides/delete-ollama-model/">model deletion guide</a></td></tr>
+</tbody>
+</table>
 <p><a href="/evidence/ollama-setup/check-ollama.py" download>Download the Python check</a> and run it with Python 3.9 or newer. By default it reads the version and two model lists on <code>127.0.0.1:11434</code>. It uses the standard library, skips HTTP proxies and makes no model downloads. If you run Ollama on a different local port, pass the actual port with <code>--port</code>.</p>
 <pre><code>python3 check-ollama.py</code></pre>
 <p>An empty model list with a valid version means the server responded. If there is no version, check that the app or service is running on the expected port. A missing <code>/v1/models</code> response affects clients using the OpenAI-compatible route, even when the native list works. <a href="/en/guides/ollama-troubleshooting/">Troubleshoot connection, missing models and HTTP 404</a>.</p>
@@ -56,6 +66,6 @@ ollama ps</code></pre>
 </section>
 </article>
 </main>
-<footer class="footer"><div class="wrap footer-inner"><a href="/en/">iPunk AI Radar</a><time datetime="2026-11-28">Nov 28, 2026</time></div><p class="wrap" data-analytics-privacy><a href="/en/privacy/">Privacy &amp; analytics</a></p></footer>
+<footer class="footer"><div class="wrap footer-inner"><a href="/en/">iPunk AI Radar</a><time datetime="2026-12-28">Dec 28, 2026</time></div><p class="wrap" data-analytics-privacy><a href="/en/privacy/">Privacy &amp; analytics</a></p></footer>
 </body>
 </html>

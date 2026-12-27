@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Codex Usage Limits: Check Your Allowance and Reset Time | iPunk AI Radar</title>
-<meta name="description" content="Find the Codex limit that stopped your task, check its reset time, and distinguish ChatGPT allowances from API rate limits and session token counts.">
+<title>How to Check Codex Usage Limits, Dashboard &amp; Reset Time | iPunk AI Radar</title>
+<meta name="description" content="Open the Codex usage dashboard (chatgpt.com/codex/settings/usage) or run /status in Codex CLI to check 5-hour/weekly limits, reset times, and API quotas.">
 <link rel="canonical" href="https://ai.ipunk.cn/en/guides/codex-usage-limits/">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/guides.css">
-<meta property="og:title" content="Codex Usage Limits: Check Your Allowance and Reset Time">
-<meta property="og:description" content="Find the exhausted Codex allowance and its reset time, or follow the API rate-limit path.">
+<meta property="og:title" content="How to Check Codex Usage Limits, Dashboard &amp; Reset Time">
+<meta property="og:description" content="Open the Codex usage dashboard or run /status in Codex CLI to check 5-hour/weekly limits, reset times, and API quotas.">
 <meta property="og:url" content="https://ai.ipunk.cn/en/guides/codex-usage-limits/">
 <meta property="og:type" content="article">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Codex Usage Limits: Check Your Allowance and Reset Time","dateModified":"2026-11-28","inLanguage":"en","mainEntityOfPage":"https://ai.ipunk.cn/en/guides/codex-usage-limits/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"How to Check Codex Usage Limits, Dashboard & Reset Time","dateModified":"2026-12-28","inLanguage":"en","mainEntityOfPage":"https://ai.ipunk.cn/en/guides/codex-usage-limits/"}</script>
 <script type="module" src="/analytics.mjs"></script>
 <script defer src="/guide-flow.js"></script>
 </head>
@@ -20,7 +20,7 @@
 <header class="topbar"><div class="wrap nav"><a class="brand" href="/en/"><span>iP</span>AI Radar</a><nav class="navlinks" aria-label="Main navigation"><a href="#chatgpt">Find your reset time</a></nav></div></header>
 <main class="wrap guide-main">
 <header class="guide-header">
-<h1>Codex Usage Limits: Check Your Allowance and Reset Time</h1>
+<h1>How to Check Codex Usage Limits, Dashboard &amp; Reset Time</h1>
 <p class="guide-answer">If you sign in to Codex with ChatGPT, open the <a href="https://chatgpt.com/codex/settings/usage">Codex usage dashboard</a> and check the reset time next to the allowance you used up. In Codex CLI, start with <code>/status</code>. If you use your own API key, check the API project’s limits and billing instead.</p>
 </header>
 <article class="article guide-article">
@@ -56,6 +56,15 @@
 </section>
 <section id="chatgpt">
 <h2>Read your 5-hour, weekly or monthly Codex limit</h2>
+<table>
+<thead><tr><th>What you want to check</th><th>Where to open or run</th><th>What it shows</th></tr></thead>
+<tbody>
+<tr><td>Codex usage dashboard (web)</td><td><a href="https://chatgpt.com/codex/settings/usage">chatgpt.com/codex/settings/usage</a></td><td>Remaining 5-hour/weekly allowances and exact reset time</td></tr>
+<tr><td>Codex CLI current session</td><td>Run <code>/status</code> inside an active CLI session</td><td>Active model, sign-in method, and current session usage</td></tr>
+<tr><td>Codex Desktop app</td><td><strong>Settings → Usage &amp; billing</strong></td><td>Workspace allowance balance and reset schedule</td></tr>
+<tr><td>API key rate limits &amp; spend</td><td><a href="https://platform.openai.com/settings/organization/limits">platform.openai.com/settings/organization/limits</a></td><td>Model RPM/TPM limits and API organization billing</td></tr>
+</tbody>
+</table>
 <ol>
 <li>Open the <a href="https://chatgpt.com/codex/settings/usage">Codex usage dashboard</a>. In ChatGPT Desktop, check <strong>Settings → Usage &amp; billing</strong> where available. Make sure the workspace matches the one where the task stopped.</li>
 <li>Read the allowance label, its remaining amount and the reset time alongside it. Plans can show different windows. In plans with both 5-hour and weekly allowances, the same work can count toward both and they can refresh at different times.</li>
@@ -86,5 +95,5 @@
 <p>OpenAI documents the <a href="https://learn.chatgpt.com/docs/app-server">App Server protocol</a> and the <a href="https://learn.chatgpt.com/docs/cli/slash-commands">CLI usage commands</a>. For account-level decisions, see <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan">Using Codex with your plan</a> and <a href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex">How Codex resets work</a>. Sources checked November 28, 2026.</p>
 </section>
 </article></main>
-<footer class="footer"><div class="wrap footer-inner"><a href="/en/">iPunk AI Radar</a><time datetime="2026-11-28">Nov 28, 2026</time></div><p class="wrap" data-analytics-privacy><a href="/en/privacy/">Privacy &amp; analytics</a></p></footer>
+<footer class="footer"><div class="wrap footer-inner"><a href="/en/">iPunk AI Radar</a><time datetime="2026-12-28">Dec 28, 2026</time></div><p class="wrap" data-analytics-privacy><a href="/en/privacy/">Privacy &amp; analytics</a></p></footer>
 </body></html>
