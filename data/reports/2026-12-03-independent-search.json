@@ -1,0 +1,771 @@
+{
+  "retrieved_on": "2026-12-03",
+  "scope": "https://ai.ipunk.cn/; final Web; America/Los_Angeles; no country/device/query filters",
+  "report_updated_at": "Not exposed by connector",
+  "summary": {
+    "full28": {
+      "days": 28,
+      "impressions": 160,
+      "clicks": 0,
+      "zero_click_days": 28
+    },
+    "previous7": {
+      "days": 7,
+      "impressions": 16,
+      "clicks": 0,
+      "zero_click_days": 7
+    },
+    "current7": {
+      "days": 7,
+      "impressions": 110,
+      "clicks": 0,
+      "zero_click_days": 7
+    },
+    "visible_pages": 19,
+    "fixed_week_cohort": {
+      "previous": 6,
+      "current": 16,
+      "retained_impression_pages": 4,
+      "repeated_clicked_pages": 0,
+      "retained_urls": [
+        "https://ai.ipunk.cn/",
+        "https://ai.ipunk.cn/en/projects/opencode/",
+        "https://ai.ipunk.cn/en/projects/rea/",
+        "https://ai.ipunk.cn/projects/opencode/"
+      ]
+    }
+  },
+  "release_boundary": {
+    "release_utc": "2026-11-28T02:38:49.865Z",
+    "release_pacific_date": "2026-11-27",
+    "first_full_post_release_date": "2026-11-28"
+  },
+  "qualification": "Date row sums are not a separate dimensionless property total. Fixed-week page intersections apply only to this AI property, not the domain total or main-site cohort. Two full post-release calendar days are insufficient for attribution. Visible rows are not indexed counts.",
+  "receipts": {
+    "dates": {
+      "request": {
+        "projectId": "d805176c-6e1f-4ca4-834b-9aa48dfd74a0",
+        "startDate": "2026-11-02",
+        "endDate": "2026-11-29",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "date"
+        ],
+        "rowLimit": 1000
+      },
+      "response": {
+        "ok": true,
+        "siteUrl": "https://ai.ipunk.cn/",
+        "startDate": "2026-11-02",
+        "endDate": "2026-11-29",
+        "dimensions": [
+          "date"
+        ],
+        "rowCount": 28,
+        "rows": [
+          {
+            "keys": [
+              "2026-11-02"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 4
+          },
+          {
+            "keys": [
+              "2026-11-03"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3
+          },
+          {
+            "keys": [
+              "2026-11-04"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "keys": [
+              "2026-11-05"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 25
+          },
+          {
+            "keys": [
+              "2026-11-06"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 3.7
+          },
+          {
+            "keys": [
+              "2026-11-07"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 47
+          },
+          {
+            "keys": [
+              "2026-11-08"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "keys": [
+              "2026-11-09"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 28.5
+          },
+          {
+            "keys": [
+              "2026-11-10"
+            ],
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 29.8
+          },
+          {
+            "keys": [
+              "2026-11-11"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 25.7
+          },
+          {
+            "keys": [
+              "2026-11-12"
+            ],
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 12.4
+          },
+          {
+            "keys": [
+              "2026-11-13"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 35.3
+          },
+          {
+            "keys": [
+              "2026-11-14"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 4.5
+          },
+          {
+            "keys": [
+              "2026-11-15"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7.5
+          },
+          {
+            "keys": [
+              "2026-11-16"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6.5
+          },
+          {
+            "keys": [
+              "2026-11-17"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 4.5
+          },
+          {
+            "keys": [
+              "2026-11-18"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "keys": [
+              "2026-11-19"
+            ],
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 2.7
+          },
+          {
+            "keys": [
+              "2026-11-20"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 5.7
+          },
+          {
+            "keys": [
+              "2026-11-21"
+            ],
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "position": 0
+          },
+          {
+            "keys": [
+              "2026-11-22"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 65
+          },
+          {
+            "keys": [
+              "2026-11-23"
+            ],
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 19.2
+          },
+          {
+            "keys": [
+              "2026-11-24"
+            ],
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "position": 0
+          },
+          {
+            "keys": [
+              "2026-11-25"
+            ],
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 7.4
+          },
+          {
+            "keys": [
+              "2026-11-26"
+            ],
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 36.5
+          },
+          {
+            "keys": [
+              "2026-11-27"
+            ],
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 10.5
+          },
+          {
+            "keys": [
+              "2026-11-28"
+            ],
+            "clicks": 0,
+            "impressions": 31,
+            "ctr": 0,
+            "position": 32.4
+          },
+          {
+            "keys": [
+              "2026-11-29"
+            ],
+            "clicks": 0,
+            "impressions": 56,
+            "ctr": 0,
+            "position": 36.9
+          }
+        ],
+        "hasMore": false
+      }
+    },
+    "pages": {
+      "request": {
+        "projectId": "d805176c-6e1f-4ca4-834b-9aa48dfd74a0",
+        "startDate": "2026-11-02",
+        "endDate": "2026-11-29",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "page"
+        ],
+        "rowLimit": 1000
+      },
+      "response": {
+        "ok": true,
+        "siteUrl": "https://ai.ipunk.cn/",
+        "startDate": "2026-11-02",
+        "endDate": "2026-11-29",
+        "dimensions": [
+          "page"
+        ],
+        "rowCount": 19,
+        "rows": [
+          {
+            "keys": [
+              "https://ai.ipunk.cn/"
+            ],
+            "clicks": 0,
+            "impressions": 16,
+            "ctr": 0,
+            "position": 11.7
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/choose/"
+            ],
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 26
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/"
+            ],
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 5
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/best-ai-coding-tools/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 5
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/canva-ai-video-generator/"
+            ],
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 30.3
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/codex-agents-md/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 81
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/codex-usage-limits/"
+            ],
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 17.2
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/delete-ollama-model/"
+            ],
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 66.9
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/extract-audio-from-video/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/ollama-embeddings/"
+            ],
+            "clicks": 0,
+            "impressions": 10,
+            "ctr": 0,
+            "position": 71
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/ollama-openai-compatible-api/"
+            ],
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 25.2
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/ollama-setup/"
+            ],
+            "clicks": 0,
+            "impressions": 15,
+            "ctr": 0,
+            "position": 51.9
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/ollama-stop-keep-alive/"
+            ],
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 46
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/opencode-mcp-server/"
+            ],
+            "clicks": 0,
+            "impressions": 24,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/opencode-ollama/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/projects/opencode/"
+            ],
+            "clicks": 0,
+            "impressions": 17,
+            "ctr": 0,
+            "position": 12.6
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/projects/rea/"
+            ],
+            "clicks": 0,
+            "impressions": 19,
+            "ctr": 0,
+            "position": 22.9
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/guides/mac-mini-m4-qwen-local-benchmark/"
+            ],
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 26.9
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/projects/opencode/"
+            ],
+            "clicks": 0,
+            "impressions": 13,
+            "ctr": 0,
+            "position": 10.4
+          }
+        ],
+        "hasMore": false
+      }
+    },
+    "previous_fixed_week_pages": {
+      "request": {
+        "projectId": "d805176c-6e1f-4ca4-834b-9aa48dfd74a0",
+        "startDate": "2026-11-16",
+        "endDate": "2026-11-22",
+        "type": "web",
+        "dataState": "final",
+        "rowLimit": 1000,
+        "dimensions": [
+          "page"
+        ]
+      },
+      "response": {
+        "ok": true,
+        "siteUrl": "https://ai.ipunk.cn/",
+        "startDate": "2026-11-16",
+        "endDate": "2026-11-22",
+        "dimensions": [
+          "page"
+        ],
+        "rowCount": 6,
+        "rows": [
+          {
+            "keys": [
+              "https://ai.ipunk.cn/"
+            ],
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 3.6
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/choose/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 4
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 4
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/projects/opencode/"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 34.5
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/projects/rea/"
+            ],
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 6.8
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/projects/opencode/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3
+          }
+        ],
+        "hasMore": false
+      }
+    },
+    "current_fixed_week_pages": {
+      "request": {
+        "projectId": "d805176c-6e1f-4ca4-834b-9aa48dfd74a0",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "type": "web",
+        "dataState": "final",
+        "rowLimit": 1000,
+        "dimensions": [
+          "page"
+        ]
+      },
+      "response": {
+        "ok": true,
+        "siteUrl": "https://ai.ipunk.cn/",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "dimensions": [
+          "page"
+        ],
+        "rowCount": 16,
+        "rows": [
+          {
+            "keys": [
+              "https://ai.ipunk.cn/"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 49
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/best-ai-coding-tools/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 5
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/canva-ai-video-generator/"
+            ],
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 30.3
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/codex-agents-md/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 81
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/codex-usage-limits/"
+            ],
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 17.2
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/delete-ollama-model/"
+            ],
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 66.9
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/extract-audio-from-video/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/ollama-embeddings/"
+            ],
+            "clicks": 0,
+            "impressions": 10,
+            "ctr": 0,
+            "position": 71
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/ollama-openai-compatible-api/"
+            ],
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 25.2
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/ollama-setup/"
+            ],
+            "clicks": 0,
+            "impressions": 15,
+            "ctr": 0,
+            "position": 51.9
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/ollama-stop-keep-alive/"
+            ],
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 46
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/opencode-mcp-server/"
+            ],
+            "clicks": 0,
+            "impressions": 24,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/opencode-ollama/"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/projects/opencode/"
+            ],
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 8.2
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/projects/rea/"
+            ],
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 22
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/projects/opencode/"
+            ],
+            "clicks": 0,
+            "impressions": 10,
+            "ctr": 0,
+            "position": 8.2
+          }
+        ],
+        "hasMore": false
+      }
+    }
+  }
+}

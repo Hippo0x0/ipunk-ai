@@ -1,0 +1,80 @@
+{
+  "checked_at": "2026-11-29T02:02:22.327783+00:00",
+  "source_head": "5756bc737a630aed70138d2a72d296c09d57cfa7",
+  "source_tree": "81f0c895e0c2f4d0fc8801c6eba963831f81cf9c",
+  "method": "Read-only HTTP, no analytics JavaScript. One request per target; network failures remain unknown. Compared before today metric update.",
+  "paths": [
+    {
+      "url": "https://ai.ipunk.cn/en/guides/best-ai-image-generator/",
+      "source_sha256": "54b4aaed9064c82e21a08b1d1f81dd48abc08cf26362864f87ff882aff6fc536",
+      "http_status": 0,
+      "transport_ok": false,
+      "one_bounded_retry": {
+        "http_status": 200,
+        "transport_ok": true,
+        "raw_sha256": "54b4aaed9064c82e21a08b1d1f81dd48abc08cf26362864f87ff882aff6fc536",
+        "bytes_match_current_source": true,
+        "self_canonical": true,
+        "noindex": false
+      }
+    },
+    {
+      "url": "https://ai.ipunk.cn/en/guides/chatgpt-alternatives/",
+      "source_sha256": "16664b074b9dce71df48c23ce86095f57513721731fc73fcc19834b50bd78aef",
+      "http_status": 200,
+      "transport_ok": true,
+      "raw_sha256": "16664b074b9dce71df48c23ce86095f57513721731fc73fcc19834b50bd78aef",
+      "bytes_match_current_source": true,
+      "self_canonical": true,
+      "noindex": false
+    },
+    {
+      "url": "https://ai.ipunk.cn/en/guides/ollama-vs-lm-studio/",
+      "source_sha256": "9bd8232a1b6baa04de1a5ecf8f2a85d87a7c65b01185f7281b3e6e4d0e1bd027",
+      "http_status": 0,
+      "transport_ok": false,
+      "one_bounded_retry": {
+        "http_status": 200,
+        "transport_ok": false
+      }
+    },
+    {
+      "url": "https://ai.ipunk.cn/en/guides/ollama-context-length/",
+      "source_sha256": "c2d293c6d879ae9a8e492c543e85a999c6ab06f490abd45f20ee2d8d026ede6f",
+      "http_status": 0,
+      "transport_ok": false,
+      "one_bounded_retry": {
+        "http_status": 0,
+        "transport_ok": false
+      }
+    },
+    {
+      "url": "https://ai.ipunk.cn/en/guides/codex-token-usage/",
+      "source_sha256": "190c65985bfbda07f56fe28fd86c7847a56bc026934d5c81058ba85c789fb4a3",
+      "http_status": 200,
+      "transport_ok": true,
+      "raw_sha256": "190c65985bfbda07f56fe28fd86c7847a56bc026934d5c81058ba85c789fb4a3",
+      "bytes_match_current_source": true,
+      "self_canonical": true,
+      "noindex": false
+    },
+    {
+      "url": "https://ai.ipunk.cn/analytics.mjs",
+      "source_sha256": "76cc022bc9b60ae7494279383308399a082860e42f6e5573b7ed5713b7e90aa4",
+      "http_status": 200,
+      "transport_ok": true,
+      "raw_sha256": "76cc022bc9b60ae7494279383308399a082860e42f6e5573b7ed5713b7e90aa4",
+      "bytes_match_current_source": true
+    },
+    {
+      "url": "https://ai.ipunk.cn/data/projects.json",
+      "source_sha256": "97e296985444bd8ce33657cbdf26637b276c545e6df85efcc92f33036bec364e",
+      "http_status": 200,
+      "transport_ok": true,
+      "raw_sha256": "97e296985444bd8ce33657cbdf26637b276c545e6df85efcc92f33036bec364e",
+      "bytes_match_current_source": true,
+      "captured_at": "2026-11-28T02:01:22.762Z"
+    }
+  ],
+  "qualification": "Delivery verification does not establish indexing, telemetry ingestion or search growth."
+}

@@ -1,0 +1,459 @@
+{
+  "retrieved_on": "2026-12-02",
+  "scope": "https://ai.ipunk.cn/; final Web; America/Los_Angeles; no country/device/query filters",
+  "report_updated_at": "Not exposed by connector",
+  "summary": {
+    "full28": {
+      "days": 28,
+      "impressions": 105,
+      "clicks": 0,
+      "zero_click_days": 28
+    },
+    "previous7": {
+      "days": 7,
+      "impressions": 17,
+      "clicks": 0,
+      "zero_click_days": 7
+    },
+    "current7": {
+      "days": 7,
+      "impressions": 55,
+      "clicks": 0,
+      "zero_click_days": 7
+    },
+    "visible_pages": 14
+  },
+  "qualification": "Date row sums are not a separate dimensionless property total. Visible pages are not indexed/stable counts. Release 2026-11-28T02:38:49.865Z falls on Nov27 18:38 America/Los_Angeles; Nov28 is the first full post-release calendar day. This window includes part of the release day and one full post-release day only; no causal impact inferred.",
+  "receipts": {
+    "dates": {
+      "request": {
+        "projectId": "d805176c-6e1f-4ca4-834b-9aa48dfd74a0",
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "type": "web",
+        "dataState": "final",
+        "rowLimit": 1000,
+        "dimensions": [
+          "date"
+        ]
+      },
+      "response": {
+        "ok": true,
+        "siteUrl": "https://ai.ipunk.cn/",
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "dimensions": [
+          "date"
+        ],
+        "rowCount": 28,
+        "rows": [
+          {
+            "keys": [
+              "2026-11-01"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "keys": [
+              "2026-11-02"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 4
+          },
+          {
+            "keys": [
+              "2026-11-03"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3
+          },
+          {
+            "keys": [
+              "2026-11-04"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "keys": [
+              "2026-11-05"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 25
+          },
+          {
+            "keys": [
+              "2026-11-06"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 3.7
+          },
+          {
+            "keys": [
+              "2026-11-07"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 47
+          },
+          {
+            "keys": [
+              "2026-11-08"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "keys": [
+              "2026-11-09"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 28.5
+          },
+          {
+            "keys": [
+              "2026-11-10"
+            ],
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 29.8
+          },
+          {
+            "keys": [
+              "2026-11-11"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 25.7
+          },
+          {
+            "keys": [
+              "2026-11-12"
+            ],
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 12.4
+          },
+          {
+            "keys": [
+              "2026-11-13"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 35.3
+          },
+          {
+            "keys": [
+              "2026-11-14"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 4.5
+          },
+          {
+            "keys": [
+              "2026-11-15"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7.5
+          },
+          {
+            "keys": [
+              "2026-11-16"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6.5
+          },
+          {
+            "keys": [
+              "2026-11-17"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 4.5
+          },
+          {
+            "keys": [
+              "2026-11-18"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "keys": [
+              "2026-11-19"
+            ],
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 2.7
+          },
+          {
+            "keys": [
+              "2026-11-20"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 5.7
+          },
+          {
+            "keys": [
+              "2026-11-21"
+            ],
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "position": 0
+          },
+          {
+            "keys": [
+              "2026-11-22"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 65
+          },
+          {
+            "keys": [
+              "2026-11-23"
+            ],
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 19.2
+          },
+          {
+            "keys": [
+              "2026-11-24"
+            ],
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "position": 0
+          },
+          {
+            "keys": [
+              "2026-11-25"
+            ],
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 7.4
+          },
+          {
+            "keys": [
+              "2026-11-26"
+            ],
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 36.5
+          },
+          {
+            "keys": [
+              "2026-11-27"
+            ],
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 10.5
+          },
+          {
+            "keys": [
+              "2026-11-28"
+            ],
+            "clicks": 0,
+            "impressions": 31,
+            "ctr": 0,
+            "position": 32.4
+          }
+        ],
+        "hasMore": false
+      }
+    },
+    "pages": {
+      "request": {
+        "projectId": "d805176c-6e1f-4ca4-834b-9aa48dfd74a0",
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "type": "web",
+        "dataState": "final",
+        "rowLimit": 1000,
+        "dimensions": [
+          "page"
+        ]
+      },
+      "response": {
+        "ok": true,
+        "siteUrl": "https://ai.ipunk.cn/",
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "dimensions": [
+          "page"
+        ],
+        "rowCount": 14,
+        "rows": [
+          {
+            "keys": [
+              "https://ai.ipunk.cn/"
+            ],
+            "clicks": 0,
+            "impressions": 16,
+            "ctr": 0,
+            "position": 11.7
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/choose/"
+            ],
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 26
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/"
+            ],
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 5
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/canva-ai-video-generator/"
+            ],
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 30.3
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/codex-usage-limits/"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 9.5
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/delete-ollama-model/"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 64
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/ollama-embeddings/"
+            ],
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 72.3
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/ollama-openai-compatible-api/"
+            ],
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 21.7
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/ollama-setup/"
+            ],
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 36
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/guides/opencode-mcp-server/"
+            ],
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 4.7
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/projects/opencode/"
+            ],
+            "clicks": 0,
+            "impressions": 18,
+            "ctr": 0,
+            "position": 12.3
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/en/projects/rea/"
+            ],
+            "clicks": 0,
+            "impressions": 16,
+            "ctr": 0,
+            "position": 23.8
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/guides/mac-mini-m4-qwen-local-benchmark/"
+            ],
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 26.9
+          },
+          {
+            "keys": [
+              "https://ai.ipunk.cn/projects/opencode/"
+            ],
+            "clicks": 0,
+            "impressions": 11,
+            "ctr": 0,
+            "position": 11.4
+          }
+        ],
+        "hasMore": false
+      }
+    }
+  }
+}

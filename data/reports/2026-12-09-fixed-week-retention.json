@@ -1,0 +1,64 @@
+{
+  "checked_at": "2026-12-09T02:05:49.472Z",
+  "site_url": "https://ai.ipunk.cn/",
+  "search_type": "web",
+  "data_state": "final",
+  "timezone": "America/Los_Angeles",
+  "previous": {
+    "start_date": "2026-11-23",
+    "end_date": "2026-11-29",
+    "date_rows": 7,
+    "impressions": 110,
+    "clicks": 0,
+    "zero_click_days": 7,
+    "visible_page_rows": 16,
+    "page_impressions": 110,
+    "clicked_pages": 0
+  },
+  "current": {
+    "start_date": "2026-11-30",
+    "end_date": "2026-12-06",
+    "date_rows": 7,
+    "impressions": 706,
+    "clicks": 3,
+    "zero_click_days": 4,
+    "visible_page_rows": 23,
+    "page_impressions": 706,
+    "clicked_pages": 3
+  },
+  "retained_impression_page_count": 14,
+  "retained_impression_urls": [
+    "https://ai.ipunk.cn/en/guides/opencode-mcp-server/",
+    "https://ai.ipunk.cn/projects/opencode/",
+    "https://ai.ipunk.cn/",
+    "https://ai.ipunk.cn/en/guides/best-ai-coding-tools/",
+    "https://ai.ipunk.cn/en/guides/codex-agents-md/",
+    "https://ai.ipunk.cn/en/guides/codex-usage-limits/",
+    "https://ai.ipunk.cn/en/guides/delete-ollama-model/",
+    "https://ai.ipunk.cn/en/guides/ollama-embeddings/",
+    "https://ai.ipunk.cn/en/guides/ollama-openai-compatible-api/",
+    "https://ai.ipunk.cn/en/guides/ollama-setup/",
+    "https://ai.ipunk.cn/en/guides/ollama-stop-keep-alive/",
+    "https://ai.ipunk.cn/en/guides/opencode-ollama/",
+    "https://ai.ipunk.cn/en/projects/opencode/",
+    "https://ai.ipunk.cn/en/projects/rea/"
+  ],
+  "repeated_clicked_page_count": 0,
+  "repeated_clicked_urls": [],
+  "entered_visible_urls": [
+    "https://ai.ipunk.cn/en/guides/opencode-go-limits/",
+    "https://ai.ipunk.cn/choose/",
+    "https://ai.ipunk.cn/en/",
+    "https://ai.ipunk.cn/en/guides/codex-token-usage/",
+    "https://ai.ipunk.cn/en/guides/perplexity-vs-chatgpt/",
+    "https://ai.ipunk.cn/en/guides/run-llm-locally/",
+    "https://ai.ipunk.cn/guides/mac-mini-m4-qwen-local-benchmark/",
+    "https://ai.ipunk.cn/guides/ollama-setup/",
+    "https://ai.ipunk.cn/projects/rea/"
+  ],
+  "not_visible_in_current_urls": [
+    "https://ai.ipunk.cn/en/guides/canva-ai-video-generator/",
+    "https://ai.ipunk.cn/en/guides/extract-audio-from-video/"
+  ],
+  "qualification": "Date-row aggregates are not independent ungrouped API totals. Page aggregates differ and are kept separate. URL intersection describes observed page rows, not indexed counts, causal impact or site-wide goals."
+}

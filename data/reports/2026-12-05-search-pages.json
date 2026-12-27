@@ -1,0 +1,245 @@
+{
+  "captured_at": "2026-12-05T02:08:23.868Z",
+  "search_type": "web",
+  "data_state": "final",
+  "timezone": "America/Los_Angeles",
+  "page_filter": null,
+  "response": {
+    "ok": true,
+    "siteUrl": "https://ai.ipunk.cn/",
+    "startDate": "2026-11-05",
+    "endDate": "2026-12-02",
+    "dimensions": [
+      "page"
+    ],
+    "rowCount": 25,
+    "rows": [
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/opencode-go-limits/"
+        ],
+        "clicks": 1,
+        "impressions": 40,
+        "ctr": 0.025,
+        "position": 47.9
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/"
+        ],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 11.8
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/choose/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 26
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/best-ai-coding-tools/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 10.8
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/canva-ai-video-generator/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 30.3
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/codex-agents-md/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 56.7
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/codex-token-usage/"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 61.5
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/codex-usage-limits/"
+        ],
+        "clicks": 0,
+        "impressions": 48,
+        "ctr": 0,
+        "position": 67.3
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/delete-ollama-model/"
+        ],
+        "clicks": 0,
+        "impressions": 38,
+        "ctr": 0,
+        "position": 70.4
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/extract-audio-from-video/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/ollama-embeddings/"
+        ],
+        "clicks": 0,
+        "impressions": 21,
+        "ctr": 0,
+        "position": 68.5
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/ollama-openai-compatible-api/"
+        ],
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 38.2
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/ollama-setup/"
+        ],
+        "clicks": 0,
+        "impressions": 87,
+        "ctr": 0,
+        "position": 68.3
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/ollama-stop-keep-alive/"
+        ],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 46.9
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/opencode-mcp-server/"
+        ],
+        "clicks": 0,
+        "impressions": 69,
+        "ctr": 0,
+        "position": 17.2
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/opencode-ollama/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 27
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/perplexity-vs-chatgpt/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/guides/run-llm-locally/"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 61
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/projects/opencode/"
+        ],
+        "clicks": 0,
+        "impressions": 21,
+        "ctr": 0,
+        "position": 20.8
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/en/projects/rea/"
+        ],
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 26.7
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/guides/mac-mini-m4-qwen-local-benchmark/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 35.2
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/guides/ollama-setup/"
+        ],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 29.4
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/projects/opencode/"
+        ],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 9.9
+      },
+      {
+        "keys": [
+          "https://ai.ipunk.cn/projects/rea/"
+        ],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 18
+      }
+    ],
+    "hasMore": false
+  }
+}

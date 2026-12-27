@@ -1,0 +1,57 @@
+{
+  "captured_at": "2026-12-04T02:11:31.014Z",
+  "search_type": "web",
+  "data_state": "final",
+  "timezone": "America/Los_Angeles",
+  "page_filter": "https://ai.ipunk.cn/en/guides/opencode-mcp-server/",
+  "response": {
+    "ok": true,
+    "siteUrl": "https://ai.ipunk.cn/",
+    "startDate": "2026-11-04",
+    "endDate": "2026-12-01",
+    "dimensions": [
+      "query"
+    ],
+    "rowCount": 4,
+    "rows": [
+      {
+        "keys": [
+          "atlassian mcp server opencode"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 72
+      },
+      {
+        "keys": [
+          "opencode mcp"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 72
+      },
+      {
+        "keys": [
+          "opencode mcp server configuration"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 59
+      },
+      {
+        "keys": [
+          "opencode.ai docs mcp servers configuration"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      }
+    ],
+    "hasMore": false
+  },
+  "note": "52 page impressions are not all attributable to the four visible query rows. Three visible configuration queries have positions 59–72; one has position 6. Tiny samples do not support a title experiment or a high-click forecast."
+}
